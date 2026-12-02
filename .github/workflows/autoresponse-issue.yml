@@ -8,7 +8,7 @@ jobs:
     comment:
         runs-on: ubuntu-latest
         steps:
-            - uses: rytswd/respost@v0.1.0
+            - uses: rytswd/respost@9161b14749b5f24e5fb2b8000e4f0f3f4ea359b2 # v0.1.0
               with:
                   title: ${{ secrets.AUTORESPONSE_TITLE }}
                   body: ${{ secrets.AUTORESPONSE_BODY_ISSUE }}

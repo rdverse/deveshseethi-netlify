@@ -12,7 +12,8 @@ module.exports = {
     // Author name, shown in left sidebar, and used in JSON-LD
     author: "Devesh Seethi",
     // Site description, shown below site image (optional)
-    description: "PhD student at Northern Illinois University | Intel AI Graduate Ambassador",
+    description:
+        "PhD student at Northern Illinois University | Intel AI Graduate Ambassador",
     // OpenGraph default image, in case you don't have an `image`
     // set in your Markdown frontmatter; relevant for social
     // sharing.

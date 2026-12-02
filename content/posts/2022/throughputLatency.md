@@ -8,19 +8,19 @@ Currently working on this post!
 
 Throught put in simplest terms means the number of data samples processed in a given time. We are concerened about throughput when we want to process large amount of data in a given period of time. One can maximize throughput by processing batches of input data and equip the resources exhaustively to maximize data processed per unit time. For example, during testing, if the dataset has a large number of data samples, a high throughput becomes favorable to save time.
 
-On the other hand, latency is the time taken to process a single sample. In real-world inference cases, the latency of the model is increasingly important for providing rapid inference rates with minimum delays. For example, if a phone camera uses object detection, the time taken to process each image should be minimized to make the application more acceptable to the end user. 
+On the other hand, latency is the time taken to process a single sample. In real-world inference cases, the latency of the model is increasingly important for providing rapid inference rates with minimum delays. For example, if a phone camera uses object detection, the time taken to process each image should be minimized to make the application more acceptable to the end user.
 
-Overall, latency is measured when processing one sample and throughput in large batches, typically of size 128-256. It comes at no surprise that the inference times are much dependant on the data, model, and the hardware device. 
+Overall, latency is measured when processing one sample and throughput in large batches, typically of size 128-256. It comes at no surprise that the inference times are much dependant on the data, model, and the hardware device.
 
 Hardware description : CPU | GPU | FPGA
 
 Upload benchmark results of object detection for inception, resnet models for different precisions and batch sizes
 
-How to benchmark inference models : 
+How to benchmark inference models :
 
 ```python
 for model_name in model_names_:
-    for precision in precisions:        
+    for precision in precisions:
         for batch_size in batch_sizes:
             model_local_path = get_model_local_path('resnet101' + '_')
             start = time.time()
@@ -39,8 +39,8 @@ for model_name in model_names_:
 ```
 
 # Write about both during training and inference
-    
-<!-- 
+
+<!--
 This is your first blog post. And it can contain a lot of stuff. So let's go through a few things.
 
 ## Code for fun or profit
