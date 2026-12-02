@@ -59,30 +59,27 @@ d3.json("/assets/data/jazz.json", function(error, graph) {
 });
 </script>
 
-Please find my [resume](/assets/pdfs/DeveshSeethiResume.pdf) and [CV](/assets/pdfs/DeveshSeethiCV.pdf) for a detailed account of my skill-set and my projects.   
+Please find my [resume](/assets/pdfs/DeveshSeethiResume.pdf) and [CV](/assets/pdfs/DeveshSeethiCV.pdf) for a detailed account of my skill-set and my projects.
 
-I have a go-getter personality, and I get things done. I enjoy getting engaged in challenging and open-ended problems to explore new paradigms of AI. I can quickly adapt to any environment and consume knowledge swiftly and build practical solutions. My flexibility in learning is a bi-product of my background in a mix of computer science and electronics. Additionally, my active research area involves leveraging AI algorithms to solve real-world problems in disease diagnostics and improve general public health, which is essentially multi-disciplinary research. I have experience in multi-disciplinary AI research with departments such as Chemistry and Behavioral and Aging Studies, where I seamlessly understood the problem,  identified, and probed critical AI-related aspects of the study. It is delightful to work in teams and I am also self-driven where my recipe for productivity is to generate critique, fine-tune/ debug methods, iterate and explore.   
+I have a go-getter personality, and I get things done. I enjoy getting engaged in challenging and open-ended problems to explore new paradigms of AI. I can quickly adapt to any environment and consume knowledge swiftly and build practical solutions. My flexibility in learning is a bi-product of my background in a mix of computer science and electronics. Additionally, my active research area involves leveraging AI algorithms to solve real-world problems in disease diagnostics and improve general public health, which is essentially multi-disciplinary research. I have experience in multi-disciplinary AI research with departments such as Chemistry and Behavioral and Aging Studies, where I seamlessly understood the problem, identified, and probed critical AI-related aspects of the study. It is delightful to work in teams and I am also self-driven where my recipe for productivity is to generate critique, fine-tune/ debug methods, iterate and explore.
 
-My research so far has shown me the importance of AI in healthcare, which motivates me to improve the efficiency of existing deep learning models such as multimodal data such as vision, language, speech, and inertial sensors. I am also passionate about optimizing the algorithms and fine-tuning their performance to different hardware resources to make the solutions pervasive and bring a balance between accessibility and practicality.  
+My research so far has shown me the importance of AI in healthcare, which motivates me to improve the efficiency of existing deep learning models such as multimodal data such as vision, language, speech, and inertial sensors. I am also passionate about optimizing the algorithms and fine-tuning their performance to different hardware resources to make the solutions pervasive and bring a balance between accessibility and practicality.
 
-
-## Research Interests 
+## Research Interests
 
 ### PhD in Computer Science
-Advisor : [Dr. Hamed Alhoori](https://alhoori.github.io/)     
-My primary research includes leveraging AI to solve public health issues and build disease diagnostic models. I am currently working on building frameworks capable of detecting activity levels and behavioral patterns from cameras and subsequently using multimodal data from sensors and audio. My focus is mainly on computer vision and multimodal algorithms relating to panoptic segmentation, person re-identifaction, and point-of-interest tracking. The final outcome of the research is to build an effecient and optimized framework that healthcare facilities either small or large are able to leverage our proposed framework for extended periods with their hardware resources. In the last year, I worked on developing an AI solution for COVID-19 testing using explainable-AI techniques that give clinicians the ability to understand the biomarkers the . Thus reinforcing trust in our AI-model and providing a scope to dynamically understand the effects 
-  
 
-### Masters in Computer Science   
-My research during masters included building machine learning and neural network models that uses sensor-fusion in several human activity recognition tasks. I also studied on differnt ways to optimize models using quantization and pruning for resource-constrained smartwatches. During the start of my master's program, I mainly worked on several projects relating to NLP with a focus on understanding the strategies and information dissiminated by bots in social media. 
+Advisor : [Dr. Hamed Alhoori](https://alhoori.github.io/)  
+My primary research includes leveraging AI to solve public health issues and build disease diagnostic models. I am currently working on building frameworks capable of detecting activity levels and behavioral patterns from cameras and subsequently using multimodal data from sensors and audio. My focus is mainly on computer vision and multimodal algorithms relating to panoptic segmentation, person re-identifaction, and point-of-interest tracking. The final outcome of the research is to build an effecient and optimized framework that healthcare facilities either small or large are able to leverage our proposed framework for extended periods with their hardware resources. In the last year, I worked on developing an AI solution for COVID-19 testing using explainable-AI techniques that give clinicians the ability to understand the biomarkers the . Thus reinforcing trust in our AI-model and providing a scope to dynamically understand the effects
 
+### Masters in Computer Science
 
-### Bachelors in Electronics and Communication Engineering     
-I worked on several projects relating to internet of things and embedded systems. I also interned at a defense research institution where I learned on how new embedded systems are tested and designed for integrating into systems at scale. I also got exposure to several professional organizations that are delineated in my Linkedin profile.   
+My research during masters included building machine learning and neural network models that uses sensor-fusion in several human activity recognition tasks. I also studied on differnt ways to optimize models using quantization and pruning for resource-constrained smartwatches. During the start of my master's program, I mainly worked on several projects relating to NLP with a focus on understanding the strategies and information dissiminated by bots in social media.
 
+### Bachelors in Electronics and Communication Engineering
 
-### Hobbies  
+I worked on several projects relating to internet of things and embedded systems. I also interned at a defense research institution where I learned on how new embedded systems are tested and designed for integrating into systems at scale. I also got exposure to several professional organizations that are delineated in my Linkedin profile.
+
+### Hobbies
+
 [Running](https://www.strava.com/athletes/60983534) and reading [books](https://twitter.com/home).
-
-
-
