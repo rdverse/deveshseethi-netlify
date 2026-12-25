@@ -12,7 +12,7 @@ Thank to quantization, we can downsize these large neural networks at a neuronal
 
 In table-1 we show all different formats and their memory footprint. You might notice that fp16 and bfloat16 have the same memory footprint. However, bfloat16 provides larger range by reducing the number of bits in mantissa and increasing the number of bits in the exponent. Therefore, using bfloat16 is more favorable over fp16 for a boost in the accuracy.
 
-# Implementation of quantization in Intel oneAPI
+## Implementation of quantization in Intel oneAPI
 
 <!--
 Quantization in neural networks means down

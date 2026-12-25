@@ -38,7 +38,7 @@ for model_name in model_names_:
                 # subtract end time with total inference time to get the initialization time
 ```
 
-# Write about both during training and inference
+## Write about both during training and inference
 
 <!--
 This is your first blog post. And it can contain a lot of stuff. So let's go through a few things.

@@ -4,7 +4,7 @@ layout: page.njk
 title: Publications
 ---
 
-# Journal Papers
+## Journal Papers
 
 An Explainable-AI approach for Diagnosis of COVID-19 using MALDI-ToF Mass Spectrometry  
 (under review)  
@@ -16,7 +16,7 @@ Journal of Mass Spectrometry and Advances in the Clinical lab, Mar 2021
 Prajkta Chivte, Zane LaCasse, **Venkata Devesh Reddy Seethi**, Pratool Bharti, Joshua Bland, Shrihari S Kadkol, Elizabeth R Gaillard  
 [publication](https://pubmed.ncbi.nlm.nih.gov/34518823/)
 
-# Conference Papers
+## Conference Papers
 
 CovidAlert - A Wristwatch-based System to Alert Users from Face Touching  
 15th EAI International Conference on Pervasive Computing Technologies for Healthcare Nov 2021  
@@ -33,7 +33,7 @@ Analyzing Twitter Bot Activity on Academic Articles
 Ashiqur Rahman, **Venkata Devesh Reddy Seethi**, Simon Shulgan, Rui Zhang, Ehsan Mohammadi, Hamed Alhoori  
 [preprint](https://alhoori.github.io/publications/ashiqur-2020-bots.pdf)
 
-# Other
+## Other
 
 Master Thesis in Human Activity Intensity Detection Using Wrist-Worn Wearable Sensors  
 Northern Illinois University, Dec 2020  
